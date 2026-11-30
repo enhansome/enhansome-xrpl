@@ -147,8 +147,8 @@
                 "id": 2724167,
                 "language": "C++",
                 "license": "ISC",
-                "last_commit": "2026-11-27T21:05:28Z",
-                "open_issues": 1105,
+                "last_commit": "2026-11-30T22:44:56Z",
+                "open_issues": 1124,
                 "owner": "XRPLF",
                 "repo": "rippled",
                 "stars": 5251,
@@ -1230,7 +1230,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:17:22.667Z",
+    "last_updated": "2026-11-30T22:53:36.025Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Awesome projects, links, and stuff with the XRPL, aka XRP Ledger.",
